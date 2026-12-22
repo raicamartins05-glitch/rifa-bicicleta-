@@ -1,0 +1,24 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#123b68;--pale:#eaf3fc;--lime:#b9e36a;--ink:#17324d}
+body{font-family:Arial,Helvetica,sans-serif;background:#f4f7fb;color:var(--ink)}
+header{max-width:1050px;margin:auto;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;color:var(--navy);letter-spacing:1px}
+header span{background:var(--lime);color:#203b0d;padding:8px 14px;border-radius:30px;font-size:11px;font-weight:900}
+main{max-width:1050px;margin:auto;padding:0 24px 30px}
+.hero{min-height:350px;border-radius:28px;padding:48px;background:linear-gradient(125deg,#123b68,#1d6396);color:white;display:flex;align-items:center;justify-content:space-between;gap:24px;overflow:hidden}
+.eyebrow{color:#75a92f;font-size:12px;font-weight:900;letter-spacing:2px;margin-bottom:12px}
+.hero .eyebrow{color:var(--lime)}
+h1{font-size:clamp(42px,7vw,68px);line-height:.98;letter-spacing:-2px}
+h1 em{font-style:normal;color:var(--lime)}
+.intro{max-width:390px;line-height:1.6;margin:20px 0 26px;color:#e4eef8}
+.hero a{display:inline-block;text-decoration:none;background:var(--lime);color:#203b0d;font-weight:900;font-size:12px;letter-spacing:1px;padding:15px 22px;border-radius:12px}
+.bike{font-size:clamp(100px,19vw,190px);filter:drop-shadow(0 15px 12px #08274466);transform:rotate(-8deg)}
+.panel{margin-top:22px;padding:30px 32px;background:white;border:1px solid #e5edf5;border-radius:22px}
+.panel h2{font-size:clamp(23px,4vw,31px);margin-bottom:8px}
+.panel p:not(.eyebrow){color:#6b7d8f;line-height:1.5}
+.trophy{float:right;font-size:48px;margin-top:-48px}
+.numbers{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:9px;margin-top:24px}
+.numbers span{display:grid;place-items:center;min-height:42px;border-radius:10px;background:var(--pale);color:var(--navy);font-weight:800;font-size:13px}
+footer{text-align:center;padding:28px 10px 10px;color:#718296;line-height:1.7}
+footer strong{color:var(--navy)}
+@media(max-width:620px){header{padding:18px 16px}main{padding:0 16px 24px}.hero{padding:32px 24px;min-height:300px}.bike{font-size:85px}.panel{padding:24px 20px}.numbers{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.numbers span{min-height:40px}}
+@media(max-width:390px){.hero{flex-direction:column;align-items:flex-start}.bike{align-self:center}}
